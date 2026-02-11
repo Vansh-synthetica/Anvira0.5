@@ -1,0 +1,35 @@
+{
+    "general": {
+      "keywords": ["hi", "hello", "hey", "chat", "talk", "help", "question", "discuss"],
+      "confidence": 1.0
+    },
+    "conversation": {
+      "keywords": ["how are you", "tell me a joke", "chat", "talk", "conversation"],
+      "confidence": 0.95
+    },
+    "maths": {
+      "keywords": ["solve", "calculate", "+", "-", "x", "÷", "integral", "equation", "math", "algebra"],
+      "confidence": 0.95
+    },
+    "science": {
+      "keywords": ["physics", "chemistry", "biology", "experiment", "photosynthesis", "space", "quantum", "atom"],
+      "confidence": 0.9
+    },
+    "finance": {
+      "keywords": ["money", "invest", "crypto", "stock", "finance", "economy", "market", "trading", "bitcoin"],
+      "confidence": 0.9
+    },
+    "medicine": {
+      "keywords": ["symptom", "treatment", "doctor", "medicine", "health", "disease", "pain", "diagnosis"],
+      "confidence": 0.85
+    },
+    "law": {
+      "keywords": ["law", "contract", "legal", "lawsuit", "court", "rights", "sue", "attorney"],
+      "confidence": 0.85
+    },
+    "education": {
+      "keywords": ["teach", "learn", "lesson", "study", "homework", "explain", "school", "college"],
+      "confidence": 0.85
+    }
+  }
+  

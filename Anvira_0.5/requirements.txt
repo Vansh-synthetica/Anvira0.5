@@ -1,0 +1,29 @@
+# === Core Application ===
+streamlit>=1.35.0       # UI framework for the chat interface
+
+# === AI / NLP Frameworks ===
+torch>=2.3.0            # Core deep learning engine (CPU/GPU)
+transformers>=4.41.0    # HuggingFace models for generators and classifiers
+sentencepiece>=0.2.0    # Tokenizer dependency for some models
+accelerate>=0.30.0      # Optimized inference for HF models
+
+# === Safety, Classification, and Utilities ===
+scikit-learn>=1.4.0     # ML-based safety checks and classifiers
+nltk>=3.8.1             # Text cleaning & safety rules
+
+# === Data Handling & Logging ===
+pandas>=2.2.2           # Logging and data analysis
+numpy>=1.26.4           # Numerical computations
+
+# === System and Networking ===
+requests>=2.31.0        # API calls and downloads
+tqdm>=4.66.4            # Progress bars for model downloads
+python-dotenv>=1.0.1    # Environment variable management
+
+# === Optional Performance & Optimization ===
+huggingface_hub>=0.22.0 # Faster HF model handling
+
+# === Optional Voice Features (TTS/STT) ===
+SpeechRecognition>=3.10.0  # For speech-to-text conversion
+gTTS>=2.5.0                # Google Text-to-Speech for voice output
+pydub>=0.25.1              # Audio file handling for TTS/STT
